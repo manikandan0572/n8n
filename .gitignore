@@ -1,0 +1,45 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+*.egg-info/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+nul
+
+# Build artifacts
+*.tsbuildinfo
+
+# Electron
+release/
+electron/dist/
+backend/dist/
+build/icon.ico
+build/icon.icns
+
+# Worktrees
+.worktrees/
+
+# Firmware binaries (built locally via build-firmware.sh)
+devices/*/firmware/*.bin
+devices/*/firmware/partitions/
